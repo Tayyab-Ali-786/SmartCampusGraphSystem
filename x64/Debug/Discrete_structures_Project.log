@@ -1,0 +1,4 @@
+﻿  CampusGraph.cpp
+C:\Users\haris hamid\source\repos\Discrete_structures_Project\Discrete_structures_Project\CampusGraph.cpp(302,14): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+C:\Users\haris hamid\source\repos\Discrete_structures_Project\Discrete_structures_Project\CampusGraph.cpp(311,8): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  Discrete_structures_Project.vcxproj -> C:\Users\haris hamid\source\repos\Discrete_structures_Project\x64\Debug\Discrete_structures_Project.exe

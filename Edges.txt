@@ -1,0 +1,11 @@
+Lab1 10 AdminOffice 50
+classroom1 10 MainGate 10
+Lab1 10 classroom2 10
+classroom1 10 classroom3 10
+classroom2 10 Lab2 10
+classroom3 10 lab3 10
+Lab2 10
+Audi 10
+MainGate 10 Audi 10
+Meetingroom 10
+AdminOffice 10 Meetingroom 10

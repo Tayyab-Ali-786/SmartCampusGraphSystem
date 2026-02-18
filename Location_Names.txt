@@ -1,0 +1,10 @@
+MainGate
+Lab1
+classroom1
+classroom2
+classroom3
+Lab2
+lab3
+AdminOffice
+Meetingroom
+Audi
